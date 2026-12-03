@@ -1,0 +1,7 @@
+../Core/Inc/glider_app.c:54:13:Console_Write	2
+../Core/Inc/glider_app.c:68:13:Console_Printf	3
+../Core/Inc/glider_app.c:93:13:GPS_PrintLine	4
+../Core/Inc/glider_app.c:113:13:GPS_ConsumeByte	7
+../Core/Inc/glider_app.c:142:13:GPS_Report	1
+../Core/Inc/glider_app.c:174:6:Glider_Init	2
+../Core/Inc/glider_app.c:219:6:Glider_Task	4

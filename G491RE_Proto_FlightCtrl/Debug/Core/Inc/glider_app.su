@@ -1,0 +1,7 @@
+../Core/Inc/glider_app.c:54:13:Console_Write	16	static
+../Core/Inc/glider_app.c:68:13:Console_Printf	272	static
+../Core/Inc/glider_app.c:93:13:GPS_PrintLine	8	static
+../Core/Inc/glider_app.c:113:13:GPS_ConsumeByte	16	static
+../Core/Inc/glider_app.c:142:13:GPS_Report	32	static
+../Core/Inc/glider_app.c:174:6:Glider_Init	8	static
+../Core/Inc/glider_app.c:219:6:Glider_Task	32	static
